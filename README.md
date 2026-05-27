@@ -4,12 +4,22 @@ Este repositorio será utilizado para construir progresivamente un proyecto peda
 
 ## Advertencia
 
-Este proyecto es únicamente académico.
+Nombre del estudiante: Jeferson Franco Fabrega
 
-No corresponde a una elección real.
-No debe recolectar datos personales reales.
-No debe usarse para campañas reales.
-No debe utilizarse para señalar personas, organizaciones o entidades.
+Nombre de la plataforma:
+Plataforma Juvenil de Participación
+
+Propósito:
+Aprender cómo la tecnología puede apoyar ejercicios pedagógicos de participación juvenil,
+transparencia y trazabilidad.
+
+## Reglas de cuidado
+
+- No usar datos reales.
+- No usar cédulas.
+- No usar información sensible.
+- No usar nombres de candidatos reales.
+- No presentar resultados como oficiales.
 
 ## Herramientas
 
