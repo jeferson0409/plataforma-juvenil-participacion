@@ -7,29 +7,55 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <article class="page">
-    <section class="hero">
+  <div class="page-shell">
+
+  <header class="hero">
+    <div class="hero-content">
       <h1>Plataforma Juvenil de Participación</h1>
-      <p>Una experiencia visual moderna para presentar la propuesta de participación juvenil, transparencia y control ciudadano.</p>
+      <p>
+        Proyecto académico para aprender participación juvenil, transparencia,
+        control ciudadano y trazabilidad mediante herramientas digitales.
+      </p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>Propósito del proyecto</h2>
+      <p>
+        Esta plataforma se construirá progresivamente como ejercicio pedagógico
+        para comprender cómo la tecnología puede apoyar procesos comunitarios
+        de participación y organización.
+      </p>
     </section>
 
-    <section class="content">
-      <div class="card">
-        <div class="badge">Aviso de práctica</div>
-        <h2>Sobre el proyecto</h2>
-        <p>Este proyecto es una práctica académica para aprender sobre participación juvenil, transparencia, control ciudadano y trazabilidad.</p>
-      </div>
+    <section class="card">
+      <h2>Advertencia pedagógica</h2>
+      <p>
+        Este proyecto no corresponde a una elección real, no recolecta datos
+        personales reales y no debe utilizarse para hacer acusaciones.
+      </p>
+    </section>
 
-      <div class="card">
-        <h2>Advertencia</h2>
-        <p>Este sistema no corresponde a una elección real y no debe usar datos personales reales.</p>
-      </div>
+    <section class="card">
+      <h2>Clase 27</h2>
+      <p>
+        En esta clase se mejora la estructura visual del proyecto y se conectan
+        los archivos HTML, CSS y JavaScript.
+      </p>
 
-      <div class="card">
-        <h2>Clase 26</h2>
-        <p>En esta clase iniciamos el repositorio, creamos la rama de trabajo y dejamos la primera evidencia del proyecto en GitHub.</p>
+      <div class="action-row">
+        <button id="btnMensaje" type="button">Ver mensaje de la clase</button>
+        <span id="mensajeClase" class="message-output" aria-live="polite"></span>
       </div>
     </section>
-  </article>
+  </main>
+
+  <footer class="footer">
+    <p>Programadores para la Paz - Módulo 3</p>
+  </footer>
+</div>
+
+  <script src="app.js"></script>
 </body>
 </html>
