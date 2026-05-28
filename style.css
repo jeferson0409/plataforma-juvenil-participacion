@@ -1,137 +1,118 @@
-:root {
-  color-scheme: dark;
-  font-family: 'Inter', Arial, sans-serif;
-  background-color: #f5f0f4;
-  color: #2f2f3a;
-}
+/* styles.css
+   CSS simple y entendible para principiantes.
+   Usa colores suaves, tipografía limpia y espacio agradable. */
 
-* {
-  box-sizing: border-box;
-}
-
+/* Estilo general de la página */
 body {
   margin: 0;
-  min-height: 100vh;
-  background: linear-gradient(180deg, #f7f3f7 0%, #ece4eb 100%);
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f5f7fb; /* color de fondo muy suave */
+  color: #1f2937; /* texto oscuro y fácil de leer */
 }
 
-.page-shell {
-  display: flex;
-  flex-direction: column;
-  min-height: 100vh;
-}
-
-.hero {
-  background: linear-gradient(135deg, #8a1538 0%, #c2185b 100%);
-  color: white;
-  padding: 40px 20px;
-  text-align: center;
-}
-
-.hero-content {
-  max-width: 900px;
+/* Contenedor central para dejar márgenes y mejor lectura */
+body > * {
+  max-width: 800px;
   margin: 0 auto;
+  padding: 24px;
 }
 
-.hero h1 {
-  font-size: clamp(2rem, 4vw, 3.25rem);
-  letter-spacing: 0.02em;
-  margin-bottom: 0.75rem;
+/* Encabezado principal */
+h1 {
+  font-size: 2.5rem;
+  margin-bottom: 16px;
+  color: #0f4c81; /* tono profesional azul oscuro */
 }
 
-.hero p {
-  margin: 0;
+/* Subtítulos */
+h2,
+h3 {
+  color: #102a43;
+  margin-top: 32px;
+  margin-bottom: 12px;
+}
+
+h2 {
+  font-size: 1.75rem;
+}
+
+h3 {
+  font-size: 1.25rem;
+}
+
+/* Párrafos con mayor legibilidad */
+p {
   line-height: 1.7;
-  max-width: 780px;
-  margin-left: auto;
-  margin-right: auto;
+  font-size: 1rem;
+  background: #ffffff;
+  border-left: 4px solid #0f4c81;
+  padding: 16px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(15, 76, 129, 0.08);
 }
 
-.container {
-  flex: 1;
-  width: min(1100px, calc(100% - 32px));
-  margin: 0 auto;
-  padding: 32px 0;
-}
-
-.card {
-  background: rgba(255, 255, 255, 0.95);
-  border-radius: 18px;
-  box-shadow: 0 18px 45px rgba(40, 20, 40, 0.08);
-  padding: 28px;
+/* Espacio extra debajo del último párrafo */
+p:last-of-type {
   margin-bottom: 24px;
-  border-left: 6px solid #c2185b;
 }
 
-.card h2 {
-  margin-top: 0;
-  color: #401331;
+/* Ajustes para pantallas pequeñas */
+@media (max-width: 600px) {
+  body > * {
+    padding: 16px;
+  }
+
+  h1 {
+    font-size: 2rem;
+  }
+
+  h2 {
+    font-size: 1.5rem;
+  }
 }
 
-.card p {
-  line-height: 1.75;
-  margin: 0 0 18px;
-}
-
-.action-row {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 16px;
-  align-items: center;
-}
-
-button {
-  appearance: none;
-  background-color: #8a1538;
+.btnPerfil {
+  background-color: #8A1538;
   color: white;
   border: none;
-  padding: 14px 22px;
-  border-radius: 999px;
-  font-size: 1rem;
-  font-weight: 600;
+  padding: 10px 16px;
+  border-radius: 5px;
   cursor: pointer;
-  transition: transform 180ms ease, background-color 180ms ease, box-shadow 180ms ease;
 }
 
-button:hover,
-button:focus-visible {
-  background-color: #751336;
-  outline: none;
-  box-shadow: 0 10px 24px rgba(138, 21, 56, 0.18);
-  transform: translateY(-1px);
+.seccion-candidatos {
+  background-color: white;
 }
 
-button:disabled {
-  background-color: #c79cae;
-  cursor: default;
-  box-shadow: none;
+.contenedor-candidatos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 18px;
+  margin-top: 20px;
 }
 
-.message-output {
-  flex: 1;
-  min-width: 200px;
-  font-size: 1rem;
-  color: #5d364d;
+.tarjeta-candidato {
+  border: 1px solid #ddd;
+  border-left: 5px solid #8A1538;
+  border-radius: 10px;
+  padding: 18px;
+  background-color: #fff;
 }
 
-.footer {
-  text-align: center;
-  padding: 20px 0;
-  background-color: #f1e6ed;
-  color: #4d3947;
+.tarjeta-candidato h3 {
+  color: #8A1538;
+  margin-top: 0;
 }
 
-@media (max-width: 620px) {
-  .card {
-    padding: 22px;
-  }
+.tarjeta-candidato button {
+  margin-top: 10px;
+}
 
-  .action-row {
-    flex-direction: column;
-    align-items: stretch;
-  }
-
-  button {
-    width: 100%;
-  }
+.detalle-perfil {
+  margin-top: 20px;
+  padding: 15px;
+  background-color: #F9EEF3;
+  border-left: 5px solid #C2185B;
+  border-radius: 8px;
 }

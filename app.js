@@ -1,24 +1,21 @@
-document.addEventListener('DOMContentLoaded', function () {
-  const botonMensaje = document.querySelector('#btnMensaje');
-  const mensajeClase = document.querySelector('#mensajeClase');
+const btnMensaje = document.getElementById('btnMensaje')
+const mensajeClase = document.getElementById('mensajeClase')
+const botonesPerfil = document.querySelectorAll('.btnPerfil')
+const detallePerfil = document.getElementById('detallePerfil')
 
-  if (!botonMensaje || !mensajeClase) {
-    console.warn('No se encontró el botón o el elemento de mensaje.');
-    return;
-  }
+let contadorDeClicks = 0
 
-  botonMensaje.addEventListener('click', function () {
-    mensajeClase.textContent =
-      'Clase 27: avanzamos en la estructura del proyecto conectando HTML, CSS y JavaScript.';
-    mensajeClase.style.display = 'inline-block';
-    mensajeClase.style.opacity = '1';
-    botonMensaje.disabled = true;
-    botonMensaje.textContent = 'Mensaje mostrado';
-  });
-});const botonMensaje = document.getElementById("btnMensaje");
-const mensajeClase = document.getElementById("mensajeClase");
+btnMensaje.addEventListener('click', () => {
+    // mensajeClase.textContent = '¡Hola! Este es un mensaje de alerta.'
+    mensajeClase.textContent = 'el texto que quisimos mostrar' + contadorDeClicks
+    contadorDeClicks = contadorDeClicks + 1
 
-botonMensaje.addEventListener("click", function () {
-  mensajeClase.textContent =
-    "Clase 27: avanzamos en la estructura del proyecto conectando HTML, CSS y JavaScript.";
-});
+
+})
+
+botonesPerfil.forEach((boton) => {
+    boton.addEventListener('click', () => {
+        const perfil = boton.getAttribute('data-perfil')
+        detallePerfil.textContent = `Información detallada del perfil: ${perfil}`
+    })
+})
